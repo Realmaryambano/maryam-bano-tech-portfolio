@@ -4,7 +4,7 @@ import {
   ArrowDown, Leaf, BarChart3, GraduationCap, Briefcase,
   ShoppingCart, Globe, Award, Sparkles, Code2, ChevronUp, ExternalLink,
   Users, Download, ImagePlus, Cpu, Layers, ChevronDown, Rocket, Database,
-  Play, Star, MessageSquareQuote, Bot, Gift, Wallet,
+  Play, Star, MessageSquareQuote, Bot, Gift, Wallet, Smartphone, Trophy, Languages,
 } from "lucide-react";
 import { FaGithub, FaLinkedin, FaYoutube } from "react-icons/fa";
 
@@ -103,8 +103,8 @@ const EXPERIENCE_PROJECTS = [
     icon: Bot,
     blurb: "Ask plain-English questions, get instant retail sales answers.",
     description:
-      "An AI-powered Streamlit dashboard built during my internship for Bonanza Satrangi's retail sales data — ask plain-English questions and get instant answers on top stores, best-selling categories, and daily sales trends, powered by an LLM layered on top of Pandas-driven analytics and data visualization.",
-    tech: ["Python", "NLP", "Streamlit", "Pandas", "Data Visualization"],
+      "An AI-powered Streamlit dashboard built during my internship for Bonanza Satrangi's retail sales data — ask plain-English questions and get instant answers on top stores, best-selling categories, and daily sales trends, powered by the Google Gemini API layered on top of Pandas-driven analytics and data visualization for real-time business insights.",
+    tech: ["Python", "Google Gemini API", "Streamlit", "Pandas", "NLP", "Data Visualization"],
     highlight: "Plain-English querying over live retail sales data",
     demoUrl: "",
     githubUrl: "https://github.com/Realmaryambano/Retail-Sales-AI-Chatbot",
@@ -123,7 +123,7 @@ const RIT_EXPERIENCE_PROJECTS = [
     description:
       "A predictive analytics project built during a remote AI-Powered Data Analysis internship supported by Rochester Institute of Technology's Tiger STRIPES Program and powered by Excelerate. Using a preprocessed dataset of 8,558 student records across 24 features, I ran exploratory data analysis, cleaned and prepped the data, then trained a Random Forest Classifier to predict high vs. low student engagement. The model surfaced feature-importance rankings and participation probabilities, all pulled together into a full data-understanding report with confusion matrix, probability heatmap, and actionable recommendations for improving program participation.",
     tech: ["Python", "Pandas", "NumPy", "Scikit-learn", "Random Forest", "Matplotlib/Seaborn", "EDA"],
-    highlight: "Random Forest model trained on 8,558 student records, 24 features",
+    highlight: "100% accuracy on a held-out test set — 8,558 records, 24 features",
     demoUrl: "",
     githubUrl: "https://github.com/Realmaryambano/student-participation-engagement-prediction",
     image: "/images/rit.png",
@@ -220,43 +220,76 @@ const PROJECTS = [
     githubUrl: "https://github.com/Realmaryambano/Bahria-University-Website-Clone",
     image: "/images/bahria.png",
   },
+  {
+    id: "productivity-tracker",
+    title: "Student Productivity Tracker",
+    tag: "Android · Kotlin",
+    accent: "blue",
+    icon: Smartphone,
+    blurb: "Tasks, a Pomodoro timer, and productivity analytics — fully offline.",
+    description:
+      "A native Android application combining smart task management, a built-in Pomodoro study timer, and productivity analytics to help students plan and focus — running 100% offline with local storage.",
+    tech: ["Kotlin", "Android Studio", "Local Storage"],
+    highlight: "Native Android app that works 100% offline",
+    demoUrl: "",
+    githubUrl: "https://github.com/Realmaryambano",
+    image: "",
+  },
 ];
 
 const EDUCATION = [
-  { school: "Bahria University, Karachi Campus", degree: "Bachelor of Computer Science", period: "Sep 2023 — Dec 2027", note: "Currently in progress" },
+  { school: "Bahria University, Karachi Campus", degree: "Bachelor of Computer Science", period: "Sep 2023 — Jun 2027 (Expected)", note: "Currently in progress" },
   { school: "Bahria College NORE 1, Karachi", degree: "Intermediate in Computer Science", period: "Sep 2021 — Jul 2023", note: "Position Holder" },
 ];
 
 const EXPERIENCES = [
   {
-    id: "rit-excelerate",
-    company: "RIT Tiger STRIPES Program · Excelerate",
-    role: "AI-Powered Data Analysis Intern",
-    period: "Jun 2026 — Jul 2026",
-    durationLabel: "1-month internship",
-    markerAccent: "violet",
+    id: "10pearls",
+    company: "10Pearls",
+    role: "Data Science Intern",
+    period: "Nov 2026 — Present",
+    durationLabel: "Current role",
+    markerAccent: "teal",
     description:
-      "A remote data analysis internship supported by Rochester Institute of Technology's Tiger STRIPES Program and powered by Excelerate. Analyzed 8,558 records of historical student participation data, ran exploratory data analysis and preprocessing, then built a Random Forest Classifier to predict future student engagement. Delivered a full data-understanding report covering feature importance, model performance, and practical recommendations for improving participation.",
-    projects: RIT_EXPERIENCE_PROJECTS,
+      "Applying Python, exploratory data analysis (EDA), and data preprocessing to analyze real-world datasets and uncover meaningful insights, then developing machine learning models and data-driven solutions based on those insights.",
+    stack: ["Python", "Pandas", "EDA", "Data Preprocessing", "Machine Learning"],
+    projects: [],
   },
   {
     id: "bonanza-satrangi",
     company: "Bonanza Satrangi",
     role: "IT Intern",
-    period: "Jul 2026 — Aug 2026",
+    period: "Jul 2026 — Sep 2026",
     durationLabel: "2-month internship",
     markerAccent: "coral",
-    description: "Worked on internal tools for complaint management and voucher reporting, using Flask and Oracle Database. Developed role-based dashboards and automated report generation.",
+    description:
+      "Built an AI-powered retail sales chatbot on the Google Gemini API, an employee complaint management system with role-based dashboards and PDF/Excel reporting, and a gift voucher management system with bulk Excel uploads, Oracle Database integration, and JasperReports-driven batch PDF generation — streamlining internal workflows and improving operational efficiency.",
+    stack: ["Python", "Flask", "Streamlit", "Pandas", "Oracle Database", "Google Gemini API", "SQL", "Jinja2", "JasperReports", "Java 21", "openpyxl", "ReportLab"],
     projects: EXPERIENCE_PROJECTS,
+  },
+  {
+    id: "rit-excelerate",
+    company: "RIT Tiger STRIPES Program · Excelerate",
+    role: "AI-Powered Data Analysis Intern (Remote)",
+    period: "Jun 2026 — Jul 2026",
+    durationLabel: "1-month internship",
+    markerAccent: "violet",
+    description:
+      "A remote data analysis internship supported by Rochester Institute of Technology's Tiger STRIPES Program and powered by Excelerate. Analyzed 8,558 records of historical student participation data, ran data cleaning, preprocessing, EDA, and feature importance analysis, then built a Random Forest Classifier that achieved 100% accuracy on a held-out test set. Delivered an executive-level report with actionable, KPI-driven recommendations for improving participation.",
+    stack: ["Python", "Pandas", "NumPy", "Scikit-learn", "Random Forest", "Matplotlib", "Seaborn", "Feature Engineering"],
+    projects: RIT_EXPERIENCE_PROJECTS,
   },
 ];
 
 const SKILLS = [
-  { group: "Languages", items: ["Python", "C++","React", "JavaScript", "TypeScript", "Java", "HTML", "CSS", "Tailwind CSS"] },
-  { group: "Web & Backend", items: ["Flask", "Django", "Next.js", "SQLAlchemy", "Jinja2", "REST APIs", "Resend API"] },
-  { group: "Databases", items: ["Oracle Database", "PostgreSQL","MongoDB", "MySQL", "SQLite", "SQL Server", "MS Access"] },
-  { group: "AI & ML", items: ["NumPy", "Pandas", "Matplotlib", "Seaborn", "Scikit-learn", "TensorFlow"] },
-  { group: "Reporting & Tools", items: ["ReportLab", "Visual Studio Code", "JasperReports", "openpyxl", "Git", "GitHub", "Jupyter"] },
+  { group: "Languages", items: ["Python", "SQL", "C++", "JavaScript", "TypeScript", "Java", "Kotlin", "R", "HTML", "CSS", "Tailwind CSS"] },
+  { group: "Web & Backend", items: ["React", "Flask", "Django", "Next.js", "SQLAlchemy", "Jinja2", "REST APIs", "Resend API", "Streamlit"] },
+  { group: "Data Science & ML", items: ["NumPy", "Pandas", "Scikit-learn", "TensorFlow", "Random Forest", "PCA", "EDA", "NLP", "Google Gemini API", "Selenium"] },
+  { group: "Data Visualization", items: ["Matplotlib", "Seaborn", "Plotly", "Streamlit Dashboards"] },
+  { group: "Databases", items: ["Oracle Database", "PostgreSQL", "MongoDB", "MySQL", "SQLite", "SQL Server (SSMS)", "MS Access"] },
+  { group: "Reporting & Documents", items: ["ReportLab", "JasperReports", "PDF Generation", "Excel Automation (openpyxl)"] },
+  { group: "Tools & Platforms", items: ["Git", "GitHub", "VS Code", "Android Studio", "Jupyter Notebook", "Google Colab", "Anaconda"] },
+  { group: "Other", items: ["Problem Solving", "Team Collaboration", "Research & Presentation", "MS Excel", "Word", "PowerPoint"] },
 ];
 
 const CERTS = [
@@ -264,6 +297,8 @@ const CERTS = [
   { title: "DataCamp Full Scholarship", org: "Bahria University Developer Society", detail: "One full year of Data Science & Analytics tracks — data analysis, Python, machine learning.", icon: Award, accent: "teal" },
   { title: "Governor Sindh GenAI, Web3 & Metaverse Initiative", org: "2023 — Present", detail: "Agentic AI, advanced Python, TypeScript, Next.js, Tailwind CSS.", icon: Code2, accent: "amber" },
   { title: "Code in Dark & Speed Programming", org: "Bahria University", detail: "Competition certificates for fast, no-autocomplete, under-pressure coding.", icon: Users, accent: "coral" },
+  { title: "Position Holder", org: "Computer Science Department · Bahria College · 2022", detail: "Recognized among the top scorers in the Computer Science department.", icon: Trophy, accent: "amber" },
+  { title: "Delegate — Model United Nations", org: "2021", detail: "Represented a delegation in debate, negotiation, and resolution drafting.", icon: Globe, accent: "blue" },
 ];
 
 // Big scrollable year strip above the Certificates & Education timeline.
@@ -341,7 +376,7 @@ const SOCIALS = [
   { label: "GitHub", value: "github.com/Realmaryambano", href: "https://github.com/Realmaryambano", icon: FaGithub },
   { label: "LinkedIn", value: "linkedin.com/in/realmaryambano", href: "https://linkedin.com/in/realmaryambano", icon: FaLinkedin },
   { label: "Email", value: "maryambano.official@gmail.com", href: "mailto:maryambano.official@gmail.com", icon: Mail },
-  { label: "Phone", value: "+92 333 2119480", href: "tel:+923332119480", icon: Phone },
+  { label: "Phone", value: "+92 318 2156789", href: "tel:+923182156789", icon: Phone },
 ];
 
 const RESUME_HREF = "/Maryam_Bano_Resume.pdf"; // host Maryam_Bano_Resume.pdf here (e.g. Next.js /public folder) or swap for your hosted link
@@ -762,8 +797,8 @@ export default function Portfolio() {
               </h1>
 
               <p className="hero__role">
-                Full-Stack Web Developer <span className="hero__sep">·</span> AI &amp; ML Enthusiast{" "}
-                <span className="hero__sep">·</span> Freelancer
+                Full-Stack Developer <span className="hero__sep">·</span> Data Science &amp; Machine Learning{" "}
+                <span className="hero__sep">·</span> Data Science Intern at 10Pearls
               </p>
 
               <p className="hero__pitch">
@@ -871,7 +906,9 @@ export default function Portfolio() {
                 />
               </Reveal>
               <Reveal delay={160} className="about__facts">
-                <div className="fact"><MapPin size={15} /><span>Based in Karachi, Pakistan</span></div>
+                <div className="fact"><MapPin size={15} /><span>Based in Nazimabad, Karachi, Pakistan</span></div>
+                <div className="fact"><Briefcase size={15} /><span>Data Science Intern at 10Pearls</span></div>
+                <div className="fact"><Languages size={15} /><span>English (Fluent) · Urdu (Native)</span></div>
                 <div className="fact"><Code2 size={15} /><span>Python · Flask · Scikit-learn · TensorFlow · Next.js · React</span></div>
                 <div className="fact"><Sparkles size={15} /><span>97.25% — Generative AI Top Performer</span></div>
               </Reveal>
@@ -907,8 +944,15 @@ export default function Portfolio() {
 </p>
 
 <p>
-  I hold a Bachelor’s degree in Computer Science from Bahria University Karachi,
-  following my intermediate studies in Computer Science at Bahria College
+  I’m currently a Data Science Intern at 10Pearls, applying Python, EDA, data
+  preprocessing, and machine learning to real-world datasets. Before that I
+  interned as an IT Intern at Bonanza Satrangi and as an AI-Powered Data
+  Analysis Intern with Excelerate.
+</p>
+
+<p>
+  I’m pursuing a Bachelor’s degree in Computer Science at Bahria University
+  Karachi (expected 2027), following my intermediate studies in Computer Science at Bahria College
   Karachi, where I was among the top scorers in my department. Along the way,
   I’ve continued learning through certifications, courses, competitions,
   hackathons, internships, and hands-on projects.
@@ -947,7 +991,7 @@ export default function Portfolio() {
             <span className="eyebrow-chip eyebrow-chip--coral">Experience</span>
           </Reveal>
           <SplitHeadline className="section__title" text="Time spent *building for real teams.*" />
-          <Reveal delay={90}><p className="section__sub">Hands-on internship work — shipping systems people at the company actually use.</p></Reveal>
+          <Reveal delay={90}><p className="section__sub">Currently a Data Science Intern at 10Pearls — plus hands-on internship work shipping systems people at the company actually use.</p></Reveal>
 
           <div className="timeline" style={{ marginTop: 24 }}>
             {EXPERIENCES.map((exp) => (
@@ -960,9 +1004,17 @@ export default function Portfolio() {
                       <span className="timeline__period">{exp.period}</span>
                     </div>
                     <p className="timeline__exp-desc">{exp.description}</p>
-                    <span className="pill pill--amber" style={{ marginBottom: 20, display: "inline-block" }}>{exp.durationLabel}</span>
+                    <span className="pill pill--amber" style={{ marginBottom: 14, display: "inline-block" }}>{exp.durationLabel}</span>
+                    {exp.stack && (
+                      <div className="exp-stack">
+                        <span className="exp-stack__label">Tech stack</span>
+                        <div className="skill-pills">
+                          {exp.stack.map((s) => <span key={s} className="skill-pill">{s}</span>)}
+                        </div>
+                      </div>
+                    )}
 
-                    <div className="projects-grid" style={{ marginTop: 4 }}>
+                    {exp.projects.length > 0 && <div className="projects-grid" style={{ marginTop: 4 }}>
                       {exp.projects.map((proj, i) => {
                         const Icon = proj.icon;
                         return (
@@ -1014,7 +1066,7 @@ export default function Portfolio() {
                           </Reveal>
                         );
                       })}
-                    </div>
+                    </div>}
                   </div>
                 </div>
               </Reveal>
@@ -1335,12 +1387,14 @@ function StyleBlock() {
         --font-body: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
         --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-        --coral: #ff6b6b;
-        --teal: #06d6a0;
-        --amber: #ffc145;
-        --violet: #7c5cfc;
-        --pink: #ff6fa5;
-        --blue: #4d9de0;
+        /* Professional palette: navy primary, deep cyan/teal secondaries,
+           muted gold highlight. Names kept so existing accent classes still work. */
+        --coral: #0e7490;
+        --teal: #0f766e;
+        --amber: #b7862c;
+        --violet: #1f4e9c;
+        --pink: #475569;
+        --blue: #3b6ea8;
         --section-accent: var(--violet);
         --container-w: 1320px;
 
@@ -1354,18 +1408,26 @@ function StyleBlock() {
         transition: background 0.4s ease, color 0.4s ease;
       }
       .site.theme-light {
-        --bg: #fbf7ff; --bg-alt: #f1e9ff; --surface: #ffffff;
-        --text: #1b1330; --text-muted: #5c5370;
-        --border: rgba(27, 19, 48, 0.14);
-        --shadow: 0 20px 45px rgba(90, 60, 160, 0.14);
-        --amber-text: color-mix(in srgb, var(--amber) 78%, black);
+        --bg: #f7f9fc; --bg-alt: #edf1f7; --surface: #ffffff;
+        --text: #0f1b2d; --text-muted: #4a5568;
+        --border: rgba(15, 27, 45, 0.12);
+        --shadow: 0 18px 40px rgba(15, 35, 70, 0.10);
+        --shadow-accent: rgba(31, 78, 156, 0.28);
+        --amber-text: color-mix(in srgb, var(--amber) 80%, black);
       }
       .site.theme-dark {
-        --bg: #0f0b1e; --bg-alt: #17112c; --surface: #241c40;
-        --text: #f6f2ff; --text-muted: #bcb2d9;
-        --border: rgba(244, 239, 255, 0.2);
-        --shadow: 0 20px 45px rgba(0, 0, 0, 0.55);
-        --amber-text: color-mix(in srgb, var(--amber) 88%, white);
+        --coral: #38a3c2;
+        --teal: #2eb39f;
+        --amber: #d6a84a;
+        --violet: #6b9be0;
+        --pink: #94a3b8;
+        --blue: #7aa5d6;
+        --bg: #0b1220; --bg-alt: #101a2c; --surface: #16223a;
+        --text: #e6edf7; --text-muted: #9fadc2;
+        --border: rgba(230, 237, 247, 0.14);
+        --shadow: 0 20px 45px rgba(0, 0, 0, 0.5);
+        --shadow-accent: rgba(107, 155, 224, 0.3);
+        --amber-text: color-mix(in srgb, var(--amber) 90%, white);
       }
 
       .site * { box-sizing: border-box; }
@@ -1386,7 +1448,7 @@ function StyleBlock() {
         display: none;
       }
       @media (min-width: 900px) { .cursor-ring { display: block; } }
-      .cursor-ring--hover { width: 52px; height: 52px; margin-left: -26px; margin-top: -26px; background: rgba(124, 92, 252, 0.12); border-color: var(--coral); }
+      .cursor-ring--hover { width: 52px; height: 52px; margin-left: -26px; margin-top: -26px; background: color-mix(in srgb, var(--violet) 12%, transparent); border-color: var(--coral); }
 
       .progress-bar { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(90deg, var(--coral), var(--violet), var(--teal)); z-index: 10000; transition: width .1s linear; }
 
@@ -1400,13 +1462,13 @@ function StyleBlock() {
         border-bottom: 1px solid transparent;
         transition: background .3s ease, border-color .3s ease, padding .3s ease, box-shadow .3s ease;
       }
-      .nav--scrolled { border-bottom-color: var(--border); padding: 10px 32px; box-shadow: 0 8px 30px rgba(90,60,160,0.08); }
+      .nav--scrolled { border-bottom-color: var(--border); padding: 10px 32px; box-shadow: 0 8px 30px rgba(15,35,70,0.08); }
 
       .nav__brand { display: flex; align-items: center; gap: 10px; background: none; border: none; color: var(--text); }
       .nav__brand-mark {
         width: 36px; height: 36px; border-radius: 11px;
         display: flex; align-items: center; justify-content: center;
-        background: linear-gradient(135deg, var(--violet), var(--coral), var(--amber));
+        background: linear-gradient(135deg, var(--violet), var(--coral));
         background-size: 200% 200%;
         color: white; font-family: var(--font-display); font-weight: 700; font-size: 14px;
         transition: transform .3s cubic-bezier(.34,1.56,.64,1);
@@ -1467,7 +1529,7 @@ function StyleBlock() {
         transition: transform .25s cubic-bezier(.34,1.56,.64,1), box-shadow .25s ease;
       }
       @media (min-width: 900px) { .nav__resume-btn { display: flex; } }
-      .nav__resume-btn:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 10px 24px rgba(124,92,252,0.35); }
+      .nav__resume-btn:hover { transform: translateY(-3px) scale(1.03); box-shadow: 0 10px 24px var(--shadow-accent); }
 
       .theme-toggle {
         width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface);
@@ -1505,10 +1567,10 @@ function StyleBlock() {
 
       /* ---------- HERO ---------- */
       .hero { position: relative; min-height: 92vh; display: flex; flex-direction: column; justify-content: center; padding: 40px clamp(20px, 5vw, 56px) 70px; overflow: hidden; }
-      .hero__blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .35; z-index: 0; animation: floaty 12s ease-in-out infinite; }
+      .hero__blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .18; z-index: 0; animation: floaty 12s ease-in-out infinite; }
       .hero__blob--1 { width: 340px; height: 340px; background: var(--violet); top: -80px; right: -60px; }
       .hero__blob--2 { width: 260px; height: 260px; background: var(--teal); bottom: 10%; left: -80px; animation-delay: -4s; }
-      .hero__blob--3 { width: 200px; height: 200px; background: var(--coral); top: 40%; right: 30%; animation-delay: -8s; opacity: .25; }
+      .hero__blob--3 { width: 200px; height: 200px; background: var(--coral); top: 40%; right: 30%; animation-delay: -8s; opacity: .12; }
       @keyframes floaty { 0%, 100% { transform: translate(0,0) scale(1); } 50% { transform: translate(20px,-30px) scale(1.08); } }
 
       .hero__grid { position: relative; z-index: 1; display: grid; gap: 50px; max-width: var(--container-w); margin: 0 auto; width: 100%; }
@@ -1541,7 +1603,7 @@ function StyleBlock() {
       .btn--primary { background: var(--text); color: var(--bg); }
       .btn--primary:hover { transform: translateY(-3px) rotate(-1deg); box-shadow: var(--shadow); }
       .btn--gradient { background: linear-gradient(135deg, var(--coral), var(--violet)); background-size: 160% 160%; color: white; }
-      .btn--gradient:hover { transform: translateY(-3px) rotate(1deg) scale(1.02); box-shadow: 0 14px 30px rgba(124,92,252,0.35); background-position: 100% 0; }
+      .btn--gradient:hover { transform: translateY(-3px) rotate(1deg) scale(1.02); box-shadow: 0 14px 30px var(--shadow-accent); background-position: 100% 0; }
       .btn--outline { background: var(--surface); color: var(--text); border: 1.5px solid var(--border); }
       .btn--outline:hover { border-color: var(--violet); color: var(--violet); transform: translateY(-3px); box-shadow: var(--shadow); }
       .btn--muted { background: var(--border); color: var(--text-muted); cursor: not-allowed; }
@@ -1742,6 +1804,10 @@ function StyleBlock() {
       }
       .pill { display: inline-block; font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 999px; }
       .pill--amber { background: color-mix(in srgb, var(--amber) 28%, transparent); color: var(--amber-text); }
+      .exp-stack { margin-bottom: 22px; max-width: 760px; }
+      .exp-stack__label { display: block; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 8px; }
+      .exp-stack .skill-pill { font-size: 11.5px; padding: 5px 11px; }
+      .timeline__marker--teal { color: var(--teal); }
 
       .exp-grid { display: grid; gap: 16px; margin-top: 14px; }
       @media (min-width: 720px) { .exp-grid { grid-template-columns: 1fr 1fr; } }
@@ -1949,7 +2015,7 @@ function StyleBlock() {
       .footer__brand-mark {
         width: 38px; height: 38px; border-radius: 12px; flex-shrink: 0;
         display: flex; align-items: center; justify-content: center;
-        background: linear-gradient(135deg, var(--violet), var(--coral), var(--amber));
+        background: linear-gradient(135deg, var(--violet), var(--coral));
         background-size: 200% 200%; animation: gradientShift 6s ease infinite;
         color: white; font-family: var(--font-display); font-weight: 700; font-size: 14px;
       }
@@ -1966,7 +2032,7 @@ function StyleBlock() {
       .to-top:hover { transform: translateY(-3px); }
 
       /* ---------- MODAL ---------- */
-      .modal-backdrop { position: fixed; inset: 0; background: rgba(10, 6, 20, 0.6); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 2000; animation: fadeIn .25s ease; }
+      .modal-backdrop { position: fixed; inset: 0; background: rgba(8, 14, 26, 0.6); backdrop-filter: blur(4px); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 2000; animation: fadeIn .25s ease; }
       @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
       .modal { position: relative; width: 100%; max-width: 560px; max-height: 85vh; overflow-y: auto; background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--card-accent); border-radius: 24px; padding: 32px; animation: popIn .35s cubic-bezier(.34,1.56,.64,1); }
       @keyframes popIn { from { opacity: 0; transform: scale(.9) translateY(20px); } to { opacity: 1; transform: scale(1) translateY(0); } }
