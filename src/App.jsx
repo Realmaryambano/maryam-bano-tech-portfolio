@@ -315,22 +315,18 @@ const STATS = [
 const TESTIMONIALS = [
   {
     quote: "Working with Maryam was an excellent experience from start to finish. She took the time to understand exactly what I needed, communicated clearly throughout the project, and was always open to feedback and improvements. What impressed me most was her ability to turn a general idea into a polished, functional, and professional-looking solution. She was reliable, detail-oriented, and genuinely invested in delivering quality work rather than simply completing the task. I would definitely recommend Maryam to anyone looking for a skilled and dedicated developer.",
-    name: "Daniel Anderson",
     role: "Freelance client",
   },
   {
     quote: "Maryam has demonstrated impressive dedication, curiosity, and consistency in her work. She approaches technical challenges with a problem-solving mindset and is not afraid to explore new technologies when a project requires them. Her ability to learn quickly and apply what she learns to real-world projects is one of her strongest qualities. She also pays close attention to the user experience and overall quality of her work. I have been particularly impressed by her growth as a developer and her willingness to continuously improve her skills.",
-    name: "Muhammad Ali Khan",
     role: "Mentor · Instructor",
   },
   {
     quote: "Working alongside Maryam was a great experience. She is someone who takes responsibility for her work and makes sure that tasks are completed properly rather than simply checking them off a list. She brings creative ideas to the table, communicates well with the team, and is always willing to help when someone is facing a technical challenge. Her combination of technical ability, attention to detail, and positive attitude made collaboration much easier. I would be happy to work with her again on future projects.",
-    name: "Samia Abubakar",
     role: "Teammate · Colleague",
   },
   {
     quote: "Maryam is a highly motivated and talented developer who consistently demonstrates a strong commitment to learning and professional growth. She has a solid foundation in full-stack development and AI-related technologies and has an impressive ability to transform ideas into practical, well-designed applications. Her work reflects both technical knowledge and creativity, while her willingness to take on challenges shows strong potential for continued growth. I would confidently recommend Maryam to any team or client looking for someone who is hardworking, adaptable, and passionate about building meaningful technology solutions.",
-    name: "James Mitchell",
     role: "LinkedIn recommendation",
   },
 ];
@@ -1244,9 +1240,8 @@ export default function Portfolio() {
                   </div>
                   <p className="testimonial-card__text">{t.quote}</p>
                   <div className="testimonial-card__who">
-                    <span className="testimonial-card__avatar">{t.name.slice(0, 1)}</span>
+                    <span className="testimonial-card__avatar">{t.role.slice(0, 1)}</span>
                     <span>
-                      <strong>{t.name}</strong>
                       <span className="testimonial-card__role">{t.role}</span>
                     </span>
                   </div>
