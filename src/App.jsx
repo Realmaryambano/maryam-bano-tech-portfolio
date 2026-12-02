@@ -244,6 +244,18 @@ const EDUCATION = [
 
 const EXPERIENCES = [
   {
+    id: "dm-clinical-research",
+    company: "DM Clinical Research",
+    role: "Data Analytics & AI Automation Intern (Patient Engagement & Innovation)",
+    period: "Dec 2026 — Present",
+    durationLabel: "Current role · Remote",
+    markerAccent: "amber",
+    description:
+      "Contributing to healthcare IT initiatives through data analytics, AI-driven solutions, and workflow automation. Supporting data management, dashboard development, reporting, and process optimization using tools such as SQL, Google Sheets, and Google Apps Script to enhance operational efficiency and patient engagement in clinical research.",
+    stack: ["Data Analytics", "SQL", "Google Sheets", "Google Apps Script", "Automation", "Data Visualization", "Workflow Automation", "Healthcare Information Technology (HIT)"],
+    projects: [],
+  },
+  {
     id: "10pearls",
     company: "10Pearls",
     role: "Data Science Intern",
@@ -286,6 +298,7 @@ const SKILLS = [
   { group: "Web & Backend", items: ["React", "Flask", "Django", "Next.js", "SQLAlchemy", "Jinja2", "REST APIs", "Resend API", "Streamlit"] },
   { group: "Data Science & ML", items: ["NumPy", "Pandas", "Scikit-learn", "TensorFlow", "Random Forest", "PCA", "EDA", "NLP", "Google Gemini API", "Selenium"] },
   { group: "Data Visualization", items: ["Matplotlib", "Seaborn", "Plotly", "Streamlit Dashboards"] },
+  { group: "Automation & Healthcare IT", items: ["Google Apps Script", "Google Sheets", "Workflow Automation", "Dashboard Reporting", "Healthcare Information Technology (HIT)"] },
   { group: "Databases", items: ["Oracle Database", "PostgreSQL", "MongoDB", "MySQL", "SQLite", "SQL Server (SSMS)", "MS Access"] },
   { group: "Reporting & Documents", items: ["ReportLab", "JasperReports", "PDF Generation", "Excel Automation (openpyxl)"] },
   { group: "Tools & Platforms", items: ["Git", "GitHub", "VS Code", "Android Studio", "Jupyter Notebook", "Google Colab", "Anaconda"] },
@@ -335,6 +348,7 @@ const TICKER_TAGS = [
   "Python", "Flask", "Django", "Next.js", "TypeScript", "Oracle Database",
   "Scikit-learn", "TensorFlow", "Open to freelance", "97.25% Top Performer",
   "REST APIs", "Machine Learning", "SQL Server", "JasperReports",
+  "Google Apps Script", "Workflow Automation",
 ];
 const TICKER_TAGS_2 = [
   "Full-Stack Developer", "Karachi, Pakistan", "Data Science", "Generative AI",
@@ -376,7 +390,6 @@ const SOCIALS = [
 ];
 
 const RESUME_HREF = "/Maryam_Bano_Resume.pdf"; // host Maryam_Bano_Resume.pdf here (e.g. Next.js /public folder) or swap for your hosted link
-const CREATIVE_PORTFOLIO_HREF = "https://maryam-bano-creative-portfolio.vercel.app/";
 
 /* ---------------------------------------------------------------------- */
 /* HOOKS                                                                   */
@@ -526,7 +539,7 @@ function ImageOrPlaceholder({ src, alt, icon: Icon = ImagePlus, label, className
 /* ---------------------------------------------------------------------- */
 
 export default function Portfolio() {
-  const [theme, setTheme] = useState("light");
+  const [theme, setTheme] = useState("dark");
   const [scrolled, setScrolled] = useState(false);
   const [progress, setProgress] = useState(0);
   const [activeItem, setActiveItem] = useState(null); // { type: 'project', data }
@@ -794,7 +807,8 @@ export default function Portfolio() {
 
               <p className="hero__role">
                 Full-Stack Developer <span className="hero__sep">·</span> Data Science &amp; Machine Learning{" "}
-                <span className="hero__sep">·</span> Data Science Intern at 10Pearls
+                <span className="hero__sep">·</span> Data Science Intern at 10Pearls{" "}
+                <span className="hero__sep">·</span> Data Analytics &amp; AI Automation Intern at DM Clinical Research
               </p>
 
               <p className="hero__pitch">
@@ -807,15 +821,6 @@ export default function Portfolio() {
                 <button className="btn btn--primary" onClick={() => scrollTo("projects")} {...hoverProps}>
                   See my work <ArrowUpRight size={16} />
                 </button>
-                <a
-                  className="btn btn--outline"
-                  href={CREATIVE_PORTFOLIO_HREF}
-                  target="_blank"
-                  rel="noreferrer"
-                  {...hoverProps}
-                >
-                  <Sparkles size={15} /> See my creative side
-                </a>
                 <a className="btn btn--gradient" href={RESUME_HREF} download {...hoverProps}>
                   <Download size={15} /> Download Resume
                 </a>
@@ -904,6 +909,7 @@ export default function Portfolio() {
               <Reveal delay={160} className="about__facts">
                 <div className="fact"><MapPin size={15} /><span>Based in Nazimabad, Karachi, Pakistan</span></div>
                 <div className="fact"><Briefcase size={15} /><span>Data Science Intern at 10Pearls</span></div>
+                <div className="fact"><Briefcase size={15} /><span>Data Analytics &amp; AI Automation Intern at DM Clinical Research</span></div>
                 <div className="fact"><Languages size={15} /><span>English (Fluent) · Urdu (Native)</span></div>
                 <div className="fact"><Code2 size={15} /><span>Python · Flask · Scikit-learn · TensorFlow · Next.js · React</span></div>
                 <div className="fact"><Sparkles size={15} /><span>97.25% — Generative AI Top Performer</span></div>
@@ -928,21 +934,17 @@ export default function Portfolio() {
 <p>
   Technology, however, is only one side of me. I’m also a novelist, writer,
   YouTuber, video editor, graphic designer, and vlogger. I love exploring
-  different forms of art and creativity — you can see that side of me on my{" "}
-  <a
-    href={CREATIVE_PORTFOLIO_HREF}
-    target="_blank"
-    rel="noreferrer"
-    style={{ color: "var(--violet)", textDecoration: "underline" }}
-  >
-    creative portfolio
-  </a>.
+  different forms of art and creativity.
 </p>
 
 <p>
   I’m currently a Data Science Intern at 10Pearls, applying Python, EDA, data
-  preprocessing, and machine learning to real-world datasets. Before that I
-  interned as an IT Intern at Bonanza Satrangi and as an AI-Powered Data
+  preprocessing, and machine learning to real-world datasets. Alongside it, I’ve
+  just joined DM Clinical Research (remote, December 2026) as a Data Analytics &amp;
+  AI Automation Intern on the Patient Engagement &amp; Innovation team, contributing
+  to healthcare IT initiatives through data analytics, AI-driven solutions, and
+  workflow automation with SQL, Google Sheets, and Google Apps Script. Before that
+  I interned as an IT Intern at Bonanza Satrangi and as an AI-Powered Data
   Analysis Intern with Excelerate.
 </p>
 
@@ -987,7 +989,7 @@ export default function Portfolio() {
             <span className="eyebrow-chip eyebrow-chip--coral">Experience</span>
           </Reveal>
           <SplitHeadline className="section__title" text="Time spent *building for real teams.*" />
-          <Reveal delay={90}><p className="section__sub">Currently a Data Science Intern at 10Pearls — plus hands-on internship work shipping systems people at the company actually use.</p></Reveal>
+          <Reveal delay={90}><p className="section__sub">Currently a Data Science Intern at 10Pearls and a Data Analytics &amp; AI Automation Intern at DM Clinical Research — plus hands-on internship work shipping systems people at the company actually use.</p></Reveal>
 
           <div className="timeline" style={{ marginTop: 24 }}>
             {EXPERIENCES.map((exp) => (
@@ -1392,6 +1394,7 @@ function StyleBlock() {
         --blue: #3b6ea8;
         --section-accent: var(--violet);
         --container-w: 1320px;
+        --page-gutter: max(clamp(20px, 5vw, 56px), calc(50vw - 660px + clamp(20px, 5vw, 56px)));
 
         position: relative;
         font-family: var(--font-body);
@@ -1451,13 +1454,13 @@ function StyleBlock() {
       .nav {
         position: sticky; top: 0; z-index: 500;
         display: flex; align-items: center; justify-content: space-between;
-        padding: 16px 32px;
+        padding: 16px var(--page-gutter);
         background: color-mix(in srgb, var(--bg) 72%, transparent);
         backdrop-filter: blur(14px);
         border-bottom: 1px solid transparent;
         transition: background .3s ease, border-color .3s ease, padding .3s ease, box-shadow .3s ease;
       }
-      .nav--scrolled { border-bottom-color: var(--border); padding: 10px 32px; box-shadow: 0 8px 30px rgba(15,35,70,0.08); }
+      .nav--scrolled { border-bottom-color: var(--border); padding: 10px var(--page-gutter); box-shadow: 0 8px 30px rgba(15,35,70,0.08); }
 
       .nav__brand { display: flex; align-items: center; gap: 10px; background: none; border: none; color: var(--text); }
       .nav__brand-mark {
@@ -1561,7 +1564,7 @@ function StyleBlock() {
       .mobile-menu__resume { display: flex; align-items: center; gap: 6px; margin-left: auto; background: linear-gradient(135deg, var(--violet), var(--coral)); color: white; padding: 10px 16px; border-radius: 999px; font-size: 13px; font-weight: 600; }
 
       /* ---------- HERO ---------- */
-      .hero { position: relative; min-height: 92vh; display: flex; flex-direction: column; justify-content: center; padding: 40px clamp(20px, 5vw, 56px) 70px; overflow: hidden; }
+      .hero { position: relative; min-height: 92vh; display: flex; flex-direction: column; justify-content: center; padding: 40px var(--page-gutter) 70px; overflow: hidden; }
       .hero__blob { position: absolute; border-radius: 50%; filter: blur(70px); opacity: .18; z-index: 0; animation: floaty 12s ease-in-out infinite; }
       .hero__blob--1 { width: 340px; height: 340px; background: var(--violet); top: -80px; right: -60px; }
       .hero__blob--2 { width: 260px; height: 260px; background: var(--teal); bottom: 10%; left: -80px; animation-delay: -4s; }
@@ -1671,7 +1674,7 @@ function StyleBlock() {
       @keyframes driftFloat { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-18px) rotate(8deg); } }
 
       /* ---------- SECTIONS ---------- */
-      .section { position: relative; padding: 100px clamp(20px, 5vw, 56px); max-width: var(--container-w); margin: 0 auto; }
+      .section { position: relative; padding: clamp(64px, 7vw, 100px) clamp(20px, 5vw, 56px); max-width: var(--container-w); margin: 0 auto; }
       .section::before {
         content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
         width: 64px; height: 3px; border-radius: 3px;
@@ -1679,7 +1682,7 @@ function StyleBlock() {
         opacity: .6;
       }
       .section--alt { background: var(--bg-alt); max-width: 100%; }
-      .section--alt > * { max-width: var(--container-w); margin-left: auto; margin-right: auto; }
+      .section--alt > * { max-width: calc(var(--container-w) - 112px); margin-left: auto; margin-right: auto; }
       .section--contact { padding-bottom: 60px; }
 
       .reveal { opacity: 0; transition: opacity .7s cubic-bezier(.16,1,.3,1), transform .7s cubic-bezier(.16,1,.3,1), filter .7s ease; }
@@ -1782,6 +1785,7 @@ function StyleBlock() {
       .timeline__row:not(:last-child)::before { content: ''; position: absolute; left: 19px; top: 40px; bottom: -4px; width: 2px; background: var(--border); }
       .timeline__marker { width: 40px; height: 40px; border-radius: 50%; background: var(--surface); border: 1px solid var(--border); display: flex; align-items: center; justify-content: center; color: var(--violet); z-index: 1; transition: transform .3s cubic-bezier(.34,1.56,.64,1); }
       .timeline__marker--coral { color: var(--coral); }
+      .timeline__marker--amber { color: var(--amber); }
       .timeline__row:hover .timeline__marker { transform: scale(1.15) rotate(8deg); }
       .timeline__row--pulse .timeline__marker { animation: markerPulse 1.1s ease; border-color: var(--violet); }
       @keyframes markerPulse {
@@ -1977,7 +1981,7 @@ function StyleBlock() {
       .testimonial-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: var(--amber); }
       .testimonial-card__quote-icon { color: var(--amber-text); opacity: .8; }
       .testimonial-card__stars { display: flex; gap: 2px; color: var(--amber); }
-      .testimonial-card__text { color: var(--text-muted); font-size: 14.5px; line-height: 1.6; margin: 0; flex-grow: 1; font-style: italic; text-align: justify; text-justify: inter-word; hyphens: auto; }
+      .testimonial-card__text { color: var(--text-muted); font-size: 14.5px; line-height: 1.6; margin: 0; flex-grow: 1; font-style: italic; }
       .testimonial-card__who { display: flex; align-items: center; gap: 10px; margin-top: 4px; }
       .testimonial-card__avatar {
         width: 34px; height: 34px; border-radius: 50%; flex-shrink: 0;

@@ -5,8 +5,6 @@ A full-stack developer & AI/ML enthusiast portfolio — built to showcase real i
 **🔗 Live Demo:** [maryam-bano-tech-portfolio.vercel.app](https://maryam-bano-tech-portfolio.vercel.app/)
 
 
-**🎨 Creative Portfolio:** [github.com/Realmaryambano/maryam-bano-creative-portfolio](https://github.com/Realmaryambano/maryam-bano-creative-portfolio)
-
 <p align="center">
   <a href="https://maryam-bano-tech-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/demo-live-brightgreen?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
@@ -112,7 +110,6 @@ vercel --prod
 - **Email:** [maryambano.official@gmail.com](mailto:maryambano.official@gmail.com)
 - **LinkedIn:** [linkedin.com/in/realmaryambano](https://linkedin.com/in/realmaryambano)
 - **GitHub:** [github.com/Realmaryambano](https://github.com/Realmaryambano)
-- **Creative Portfolio:** [maryam-bano-creative-portfolio](https://github.com/Realmaryambano/maryam-bano-creative-portfolio)
 
 ---
 
